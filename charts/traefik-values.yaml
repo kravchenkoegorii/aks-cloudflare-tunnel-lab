@@ -1,0 +1,22 @@
+fullnameOverride: tunnel-lab-traefik
+ingressClass:
+  enabled: true
+  name: tunnel-lab
+  isDefaultClass: false
+providers:
+  kubernetesCRD:
+    enabled: false
+  kubernetesIngress:
+    enabled: true
+    ingressClass: tunnel-lab
+    namespaces:
+      - tunnel-lab
+    publishedService:
+      enabled: false
+ports:
+  websecure:
+    expose:
+      default: false
+service:
+  spec:
+    type: ClusterIP

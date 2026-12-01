@@ -1,0 +1,13 @@
+replicaCount: 1
+image:
+  repository: cloudflare/cloudflared
+  tag: ""
+existingSecret:
+  name: cloudflared-token
+  key: token
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 256Mi

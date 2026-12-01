@@ -1,0 +1,28 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #102526;
+  color: #edf8f4;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+main {
+  margin: 1rem;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  border: 1px solid #47726b;
+  border-radius: 1rem;
+  background: #183a37;
+}
+
+h1 {
+  margin: 0;
+  max-width: 20ch;
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1.05;
+}

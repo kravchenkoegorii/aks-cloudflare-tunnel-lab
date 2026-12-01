@@ -1,0 +1,10 @@
+.idea/
+.env*
+*.local.yml
+*.local.yaml
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
